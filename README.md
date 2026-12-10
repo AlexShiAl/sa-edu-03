@@ -34,4 +34,4 @@
 
 ## Разработчику
 
-[Задача на прототип](docs/task.md) · [Как принимаем работу](docs/acceptance.md)
+[Задача на прототип](docs/task.md) · [Как принимаем работу](docs/acceptance.md) · [Устройство и запуск](docs/design.md) · [Предыдущие части проекта](materials/om1-om2.pdf)
