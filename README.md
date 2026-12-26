@@ -35,3 +35,7 @@
 ## Разработчику
 
 [Задача на прототип](docs/task.md) · [Как принимаем работу](docs/acceptance.md) · [Устройство и запуск](docs/design.md) · [Предыдущие части проекта](materials/om1-om2.pdf)
+
+## ОМ4
+
+[Результаты приёмки](docs/acceptance-review.md) · [Бриф для нового продакта](docs/brief.md)
